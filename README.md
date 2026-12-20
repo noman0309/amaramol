@@ -1,0 +1,2 @@
+# amaramol
+Daily amol tracker
